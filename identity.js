@@ -81,13 +81,7 @@
           <figure><div><span class="winchip">♥ drawer.exe<br><em>─ □ ×</em></span></div><figcaption><b>WINDOW</b>옛 컴퓨터 창, 정보를 담는 틀</figcaption></figure>
 `)}
 
-      ${block('06', 'VOICE', '친구가 보낸 문자처럼', '달랑은 설명서처럼 말하지 않아. 옆자리 친구가 “이것도 끼워볼래?” 하고 건네듯이 말해. 엮고, 끼우고, 서랍에서 꺼내는 달랑의 이야기가 말투에서도 이어지게.', `
-        <div class="voices">
-          <div><small>구슬을 끼울 때</small><p>“하나 더 끼워볼까?”</p><span>정답은 없어. 그러니까 “이렇게 해” 대신 “같이 해볼까?”라고 물어.</span></div>
-          <div><small>매듭을 지을 때</small><p>“좋아, 더 묶어볼까?”</p><span>처음이면 서툰 게 당연해. 한 칸 엮을 때마다 옆에서 맞장구쳐 줘.</span></div>
-          <div><small>장바구니가 비었을 때</small><p>“서랍이 비었어요”</p><span>장바구니를 서랍이라고 불러. 버리지 못한 것들을 담아 두던 그 서랍이야.</span></div>
-        </div>`)}
-      ${block('07', 'APPLICATION', '실제 물건에 얹으면', '태그, 파우치, 스티커에 같은 로고와 색 규칙을 적용한 시안이에요.', `
+      ${block('06', 'APPLICATION', '실제 물건에 얹으면', '태그, 파우치, 스티커에 같은 로고와 색 규칙을 적용한 시안이에요.', `
         <div class="applies">
           <figure><div class="tag"><img src="logo/main-small.svg" alt="dallang"><span>handmade in your drawer</span><span>No. 2004</span></div><figcaption><b>HANG TAG</b></figcaption></figure>
           <figure><div class="mini-pouch">${part('pouch')}${logo('badge', '배지를 붙인 파우치')}</div><figcaption><b>KIT POUCH</b></figcaption></figure>

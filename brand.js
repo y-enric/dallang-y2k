@@ -258,7 +258,6 @@ const pages = {
       <div class="id-grid">
         <div data-reveal><img class="id-logo" src="logo/main.svg" alt="dallang 메인 로고"><small>한 줄의 끈으로 쓴 글자. 두 l이 매듭 고리가 돼요.</small></div><div data-reveal><img class="id-logo" src="logo/badge.svg" alt="dallang 원형 배지"><small>스티커와 태그에 쓰는 서브 로고.</small></div><div data-reveal><img class="id-logo" src="logo/stacked.svg" alt="dallang 2단 로고"><small>정사각 공간용 2단 조합.</small></div><div data-reveal><img class="id-logo" src="logo/app-icon.svg" alt="dallang 심볼 아이콘"><small>두 매듭 고리 심볼.</small></div>
         <div data-reveal><div class="chips">${['#ff3ea5', '#c6f432', '#35d6e8', '#b8a1ff', '#ffe53d', '#17151f'].map((c) => `<span style="background:${c}">${c}</span>`).join('')}</div><small>서랍 속 문구류에서 가져온 팝 컬러.</small></div>
-        <div data-reveal><p class="voice">"하나 더 끼워볼까?"</p><small>말투는 친구처럼 짧게.</small></div>
         <div data-reveal><div class="tag"><img src="logo/main-small.svg" alt="dallang"><span>handmade in your drawer</span><span>No. 2004</span></div><small>패키지 태그 시안.</small></div>
       </div>
     </section>`,
