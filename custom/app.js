@@ -541,6 +541,24 @@ function stickerButton(key) {
   return b;
 }
 
+// 다운로드가 막힌 환경용: 완성 이미지를 크게 띄워 길게 눌러 저장하게 합니다.
+function showSaveSheet(src) {
+  document.querySelector('.save-sheet')?.remove();
+  const close = () => {
+    sheet.remove();
+    if (src.startsWith('blob:')) URL.revokeObjectURL(src);
+  };
+  const sheet = el('div', { className: 'save-sheet', role: 'dialog' },
+    el('div', { className: 'save-card' },
+      el('img', { src, alt: '완성한 달랑 키링' }),
+      el('p', { textContent: '이미지를 길게 눌러 “사진에 저장”을 선택하세요.' }),
+      el('button', { type: 'button', className: 'btn', textContent: '닫기', onclick: close })));
+  sheet.setAttribute('aria-modal', 'true');
+  sheet.setAttribute('aria-label', '이미지 저장');
+  sheet.onclick = (e) => { if (e.target === sheet) close(); };
+  document.body.append(sheet);
+}
+
 function shareControls() {
   const loadFont = () => document.fonts.load(`${FONTS[state.font].weight} 40px ${FONTS[state.font].family}`, state.name || '달랑');
   const input = el('input', { type: 'text', maxLength: 16, value: state.name, placeholder: '이름표 문구 (16자)' });
@@ -549,11 +567,34 @@ function shareControls() {
   input.oninput = () => { state.name = input.value; loadFont(); };
   loadFont();
   const status = el('small', { textContent: '꾸민 내용과 문구는 선물 링크에 담겨요. 개인정보는 쓰지 마세요.' });
+  // 모바일 저장: iOS 사파리와 앱 안 브라우저(카톡·인스타 등)는 <a download>를 무시해요.
+  // 1) 공유 시트(“이미지 저장”) → 2) 일반 다운로드 → 3) 이미지를 띄워 길게 눌러 저장, 순서로 시도합니다.
   const save = async () => {
     await loadFont().catch(() => {});
     angle = speed = 0; // 저장할 때는 키링을 똑바로 세웁니다.
     render.once();
-    el('a', { href: canvas.toDataURL('image/png'), download: 'dallang.png' }).click();
+    const blob = await new Promise((ok) => canvas.toBlob(ok, 'image/png'));
+    if (!blob) return showSaveSheet(canvas.toDataURL('image/png'));
+    const file = new File([blob], 'dallang.png', { type: 'image/png' });
+    const mobile = matchMedia('(pointer: coarse)').matches;
+    if (mobile && navigator.canShare?.({ files: [file] })) {
+      try {
+        await navigator.share({ files: [file], title: '달랑 키링' });
+        status.textContent = '공유 창에서 “이미지 저장”을 누르면 사진첩에 저장돼요.';
+        return;
+      } catch (err) {
+        if (err.name === 'AbortError') return; // 사용자가 공유 창을 닫음
+      }
+    }
+    const inApp = /KAKAOTALK|Instagram|FBAN|FBAV|NAVER|Line\/|Claude/i.test(navigator.userAgent);
+    const iOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    if (mobile && (inApp || iOS)) return showSaveSheet(URL.createObjectURL(blob));
+    const url = URL.createObjectURL(blob);
+    const a = el('a', { href: url, download: 'dallang.png' });
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 10000);
   };
   const copy = async () => {
     const url = `${location.origin}${location.pathname}#${encodeURIComponent(JSON.stringify(state))}`;
