@@ -1,0 +1,75 @@
+footer { background: #17151f; color: #fff; text-align: left; padding: 72px 24px 32px; font-size: .95rem; }
+.ft { max-width: 1100px; margin: auto; display: grid; grid-template-columns: 1.1fr 1.3fr .8fr; gap: 40px; align-items: start; }
+.ft-about > img { width: 200px; display: block; margin-bottom: 24px; }
+.ft-about h2 { font-size: 1.8rem; line-height: 1.35; color: #c6f432; margin-bottom: 14px; }
+.ft-about p { line-height: 1.85; color: #d9d5e4; }
+.ft-tags { display: flex; gap: 8px; margin-top: 18px; }
+.ft-tags span { padding: 2px 14px; border: 1px solid #c6f432; border-radius: 99px; font: 800 .75rem var(--mono); color: #c6f432; }
+
+.film { margin: 0; border: 2px solid #ff8fcb; border-radius: 14px; overflow: hidden; background: #000; box-shadow: 0 0 40px #ff2f9e40; }
+.film-top, .film-bar { display: flex; align-items: center; gap: 12px; padding: 8px 14px; background: linear-gradient(180deg,#ffd9ef,#ff8fcb); color: #5a0a3c; font: 800 .75rem var(--mono); }
+.film-top b { flex: 1; text-align: center; }
+.film-top span:first-child { color: #c0003c; }
+.film-screen { position: relative; aspect-ratio: 4 / 3; overflow: hidden; }
+.scene { position: absolute; inset: 0; opacity: 0; transition: opacity .6s; }
+.scene.on { opacity: 1; }
+.scene img { width: 100%; height: 100%; object-fit: cover; }
+.scene.on img { animation: kenburns 3.4s ease-out both; }
+.film.paused .scene img { animation-play-state: paused; }
+@keyframes kenburns { from { scale: 1.18; translate: 2% 1%; } to { scale: 1.02; translate: 0 0; } }
+.scene em { position: absolute; left: 0; right: 0; bottom: 14px; text-align: center; font-style: normal; font-weight: 900; font-size: 1.2rem; color: #fff; text-shadow: 0 2px 8px #000, 0 0 3px #000; }
+.film-screen::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg,#0000 0 3px,#00000022 3px 4px); }
+.film-bar button { width: 34px; height: 28px; border: 1px solid #fff; border-radius: 8px; background: #fff; color: #a80d63; cursor: pointer; }
+.film-bar i { flex: 1; height: 8px; border-radius: 99px; background: #ffffffa0; overflow: hidden; }
+.film-bar u { display: block; width: 0; height: 100%; background: #e8147f; }
+.film figcaption { padding: 8px 14px; background: #17151f; color: #bcb6cc; font-size: .8rem; }
+
+.ft-qr { text-align: center; padding: 20px; border-radius: 18px; background: #c6f432; color: #17151f; }
+.ft-qr canvas { width: 100%; max-width: 180px; margin: 0 auto 12px; image-rendering: pixelated; border-radius: 8px; }
+.ft-qr b { display: block; font: 900 1.2rem var(--mono); }
+.ft-qr p { font-size: .8rem; line-height: 1.6; margin-top: 6px; }
+
+.ft-links { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; padding-top: 32px; border-top: 1px solid #ffffff2b; }
+.ft-links > div { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.ft-links b { font: 800 .75rem var(--mono); letter-spacing: .14em; color: #ff8fcb; }
+.ft-links a { border: 0; padding: 0; font-size: .92rem; font-weight: 700; color: #fff; font-family: inherit; }
+.ft-links a:hover { color: #c6f432; text-decoration: underline; background: none; box-shadow: none; }
+.ft-links span { font-size: .82rem; color: #bcb6cc; }
+.ft-copy { grid-column: 1 / -1; text-align: center; font: 700 .72rem var(--mono); letter-spacing: .2em; color: #8b859c; }
+
+@media (max-width: 900px) { .ft { grid-template-columns: 1fr 1fr; } .film { grid-column: 1 / -1; order: -1; } }
+@media (max-width: 560px) { .ft { grid-template-columns: 1fr; } .ft-links { grid-template-columns: 1fr 1fr; } }
+
+/* 모바일 안내 문구는 짧게 */
+@media (max-width: 760px) { .notice .long { display: none; } }
+
+/* 영상이 주인공: 전체 폭, 소개는 아래 */
+.ft { grid-template-columns: 1fr; gap: 56px; }
+.film { order: -1; width: 100%; }
+.film-screen { aspect-ratio: 16 / 9; max-height: 78vh; width: 100%; }
+.scene img.blur { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: blur(22px) brightness(.6) saturate(1.3); scale: 1.15; animation: none; }
+.scene img.main { position: relative; display: block; width: 100%; height: 100%; object-fit: contain; }
+.scene.on img.blur { animation: none; }
+.scene.on img.main { animation: filmzoom 3.4s ease-out both; }
+@keyframes filmzoom { from { scale: .94; } to { scale: 1; } }
+.scene em { font-size: clamp(1.1rem, 3vw, 2.2rem); bottom: 5%; }
+.film figcaption { text-align: center; }
+.ft-about { display: grid; grid-template-columns: 1fr 1.2fr; gap: 12px 48px; align-items: start; }
+.ft-about > img { width: 220px; margin: 0; }
+.ft-about h2 { grid-row: 2 / span 2; margin: 8px 0 0; }
+.ft-about p { grid-column: 2; }
+.ft-about > p:first-of-type { grid-row: 1 / span 2; }
+.ft-links a, .ft-links a.on, .ft-links a:hover { background: none; border: 0; box-shadow: none; padding: 0; color: #fff; text-shadow: none; }
+.ft-links a:hover { color: #c6f432; }
+@media (max-width: 760px) {
+  .film-screen { aspect-ratio: 4 / 5; }
+  .ft-about { display: block; }
+  .ft-about h2 { margin: 20px 0 12px; }
+}
+/* 모바일: 누르기 쉬운 링크 높이, 읽히는 작은 글자 */
+@media (max-width: 760px) {
+  footer .ft-links a { display: flex; align-items: center; min-height: 36px; }
+  .tag span { font-size: .75rem; }
+  header nav { flex-wrap: nowrap; gap: 0; }
+  header nav a { padding: 6px 5px; font-size: .72rem; white-space: nowrap; }
+}

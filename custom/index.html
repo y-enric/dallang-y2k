@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>달랑 DALLANG — Y2K 키링 공방</title>
+  <link rel="icon" href="../logo/favicon.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Bagel+Fat+One&family=Jua&family=Gaegu:wght@700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="game.css">
+</head>
+<body data-step="start">
+  <div class="marquee" aria-hidden="true"><span>엮고 ★ 끼우고 ★ 달랑 ★ 엮고 ★ 끼우고 ★ 달랑 ★ 엮고 ★ 끼우고 ★ 달랑 ★ 엮고 ★ 끼우고 ★ 달랑 ★ </span></div>
+  <header>
+    <a class="logo" href="../index.html" title="스토어로 돌아가기"><img src="../logo/main-small.svg" alt="dallang"></a>
+    <ol id="progress" aria-label="진행 단계"></ol>
+  </header>
+
+  <main>
+    <section class="stage">
+      <canvas id="canvas" width="700" height="800" aria-label="내가 만드는 키링"></canvas>
+      <p id="hint" role="status"></p>
+    </section>
+
+    <aside class="panel">
+      <h1 id="title"></h1>
+      <p id="desc"></p>
+      <div id="controls"></div>
+      <div class="nav">
+        <button id="back" class="btn ghost">이전</button>
+        <button id="next" class="btn">다음</button>
+      </div>
+    </aside>
+  </main>
+
+  <script src="deco.js"></script>
+  <script src="app.js"></script>
+  <script src="../sound.js"></script>
+</body>
+</html>

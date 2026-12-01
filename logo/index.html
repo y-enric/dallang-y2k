@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>dallang 로고 시스템</title>
+<style>
+*{margin:0;box-sizing:border-box}body{background:#fffdf0;color:#17151f;font:14px/1.5 "Malgun Gothic",system-ui,sans-serif;padding:20px}
+h2{font-size:17px;margin:18px 0 8px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}figure{min-width:0}.w2{grid-column:span 2}
+figure div{border:3px solid #17151f;border-radius:18px;height:200px;display:flex;align-items:center;justify-content:center;padding:18px;overflow:hidden}
+img{max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain}figcaption{font-size:12px;margin-top:4px}
+.sizes{display:flex;gap:36px;align-items:flex-end;flex-wrap:wrap;background:#fff;border:3px solid #17151f;border-radius:18px;padding:20px}
+@media(max-width:720px){.grid{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<h2>01 메인 로고</h2><div class="grid"><figure class="w2"><div style="background:#ffe53d"><img src="main.svg?v=1796128330297" alt="기본"></div><figcaption>기본 · main.svg</figcaption></figure><figure class="w2"><div style="background:#ffffff"><img src="lockup.svg?v=1796128330297" alt="슬로건 조합"></div><figcaption>슬로건 조합 · lockup.svg</figcaption></figure></div>
+<h2>02 서브 로고</h2><div class="grid"><figure class=""><div style="background:#35d6e8"><img src="stacked.svg?v=1796128330297" alt="2단 조합"></div><figcaption>2단 조합 · stacked.svg</figcaption></figure><figure class=""><div style="background:#ffffff"><img src="badge.svg?v=1796128330297" alt="원형 배지"></div><figcaption>원형 배지 · badge.svg</figcaption></figure><figure class=""><div style="background:#c6f432"><img src="symbol.svg?v=1796128330297" alt="심볼"></div><figcaption>심볼 · symbol.svg</figcaption></figure><figure class=""><div style="background:#ffffff"><img src="app-icon.svg?v=1796128330297" alt="앱 아이콘"></div><figcaption>앱 아이콘 · app-icon.svg</figcaption></figure></div>
+<h2>03 색상 버전</h2><div class="grid"><figure class=""><div style="background:#17151f"><img src="main-reverse.svg?v=1796128330297" alt="어두운 배경"></div><figcaption>어두운 배경 · main-reverse.svg</figcaption></figure><figure class=""><div style="background:#ff3ea5"><img src="main-on-pink.svg?v=1796128330297" alt="핑크 배경"></div><figcaption>핑크 배경 · main-on-pink.svg</figcaption></figure><figure class=""><div style="background:#ffffff"><img src="main-mono.svg?v=1796128330297" alt="1도 인쇄"></div><figcaption>1도 인쇄 · main-mono.svg</figcaption></figure><figure class=""><div style="background:#ffffff"><img src="favicon.svg?v=1796128330297" alt="파비콘"></div><figcaption>파비콘 · favicon.svg</figcaption></figure></div>
+<h2>04 크기 규칙: 240px 이상은 기본, 그보다 작으면 단순형, 40px 이하는 파비콘</h2>
+<div class="sizes"><figure><img src="main.svg" alt="" style="width:240px;height:auto"><figcaption>240px</figcaption></figure><figure><img src="main-small.svg" alt="" style="width:96px;height:auto"><figcaption>96px</figcaption></figure><figure><img src="favicon.svg" alt="" style="width:32px;height:auto"><figcaption>32px</figcaption></figure></div>
+</body></html>
