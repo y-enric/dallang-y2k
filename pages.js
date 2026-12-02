@@ -28,8 +28,7 @@
           <div class="partner-banners">
             <iframe src="https://coupa.ng/crAmM2" width="120" height="240" frameborder="0" scrolling="no" referrerpolicy="unsafe-url" title="쿠팡 파트너스 제휴 배너 1"></iframe>
             <iframe src="https://coupa.ng/crAnKY" width="120" height="240" frameborder="0" scrolling="no" referrerpolicy="unsafe-url" title="쿠팡 파트너스 제휴 배너 2"></iframe>
-          </div>
-          <div class="partner-banners">
+
             <iframe src="https://coupa.ng/crAnXP" width="120" height="240" frameborder="0" scrolling="no" referrerpolicy="unsafe-url" title="쿠팡 파트너스 제휴 배너 3"></iframe>
             <iframe src="https://coupa.ng/crAnT5" width="120" height="240" frameborder="0" scrolling="no" referrerpolicy="unsafe-url" title="쿠팡 파트너스 제휴 배너 4"></iframe>
           </div>

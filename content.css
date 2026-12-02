@@ -159,3 +159,5 @@ main > .pagehero + .wrap { margin-top: 20px; padding-top: 66px; }
 .partner-body { flex-direction: column; text-align: center; gap: 18px; }
 .partner-banners { display: flex; justify-content: center; gap: clamp(16px, 8vw, 72px); }
 .partner-text { max-width: 560px; }
+/* 네 개를 한 줄로, 좁은 화면에서는 자동으로 두 줄 */
+.partner-banners { flex-wrap: wrap; gap: 20px clamp(14px, 4vw, 36px); }
