@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://y-enric.github.io/dallang-y2k/sitemap.xml
