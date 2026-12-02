@@ -29,10 +29,14 @@
             <iframe src="https://coupa.ng/crAmM2" width="120" height="240" frameborder="0" scrolling="no" referrerpolicy="unsafe-url" title="쿠팡 파트너스 제휴 배너 1"></iframe>
             <iframe src="https://coupa.ng/crAnKY" width="120" height="240" frameborder="0" scrolling="no" referrerpolicy="unsafe-url" title="쿠팡 파트너스 제휴 배너 2"></iframe>
           </div>
+          <div class="partner-banners">
+            <iframe src="https://coupa.ng/crAnXP" width="120" height="240" frameborder="0" scrolling="no" referrerpolicy="unsafe-url" title="쿠팡 파트너스 제휴 배너 3"></iframe>
+            <iframe src="https://coupa.ng/crAnT5" width="120" height="240" frameborder="0" scrolling="no" referrerpolicy="unsafe-url" title="쿠팡 파트너스 제휴 배너 4"></iframe>
+          </div>
           <div class="partner-text">
             <p class="partner-tag">광고 · 제휴 링크</p>
             <p class="partner-law">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
-            <p class="partner-note">위 배너 두 개는 외부 쇼핑몰(쿠팡)로 연결되는 링크예요. 달랑이 파는 상품이 아니며, 달랑 사이트에서는 실제 판매와 결제가 이루어지지 않아요.</p>
+            <p class="partner-note">위 배너 네 개는 외부 쇼핑몰(쿠팡)로 연결되는 링크예요. 달랑이 파는 상품이 아니며, 달랑 사이트에서는 실제 판매와 결제가 이루어지지 않아요.</p>
           </div>
         </div>
       </div>
