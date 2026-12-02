@@ -19,6 +19,22 @@
       <i class="spark" style="left:22%;top:34%;--s:30px"></i><i class="spark" style="left:76%;top:20%;--s:42px;animation-delay:-1s"></i><i class="spark" style="left:58%;top:70%;--s:24px;animation-delay:-.5s"></i>
     </div>
     <ul class="picks">${sampleList().map((p) => `<li><a href="#product/${p.id}"><b>${p.name}</b><span>${won(p.price)}</span></a></li>`).join('')}</ul>`;
+  // 쿠팡 파트너스 제휴 배너: 대가성 문구를 배너 바로 옆에 눈에 띄게 둡니다.
+  const partnerHTML = () => `
+    <section class="partner" aria-label="제휴 링크">
+      <div class="partner-win">
+        <div class="win-bar"><span>♥ partner_link.exe</span><em>─ □ ×</em></div>
+        <div class="partner-body">
+          <iframe src="https://coupa.ng/crAmM2" width="120" height="240" frameborder="0" scrolling="no" referrerpolicy="unsafe-url" title="쿠팡 파트너스 제휴 배너"></iframe>
+          <div>
+            <p class="partner-tag">광고 · 제휴 링크</p>
+            <p class="partner-law">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+            <p class="partner-note">왼쪽 배너는 외부 쇼핑몰(쿠팡)로 연결되는 링크예요. 달랑이 파는 상품이 아니며, 달랑 사이트에서는 실제 판매와 결제가 이루어지지 않아요.</p>
+          </div>
+        </div>
+      </div>
+    </section>`;
+
   pages.home = () => `
     ${posterHTML()}
     <div class="ticker" aria-hidden="true"><span>${'knot ✦ bead ✦ dallang ♥ '.repeat(12)}</span></div>
@@ -82,7 +98,9 @@
       ${img('cd', '스티커를 붙인 CD', 'disc')}
       <div data-reveal><p class="sec-no"><b>06</b> LOOKBOOK</p><h2>drawer<br>diary</h2><p class="lead">달랑이 있는 하루를 다이어리에 붙였어요. 거울 셀카, 뒷주머니, 책상 위의 낙서까지 한 장씩 넘겨 보세요.</p><p style="margin-top:20px"><a class="btn alt" href="#lookbook">다이어리 펼치기</a></p>
         <div class="stickers"><span>&lt;333*</span><span>달랑 M3!</span><span>KNOT-0H!</span><span>so cute!</span><span>I ♥ BEADS</span></div></div>
-    </section>`;
+    </section>
+
+    ${partnerHTML()}`;
 
   pages.about = () => `
     <section class="cover">
