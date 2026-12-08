@@ -1,0 +1,9 @@
+# 대표 주소(pages.dev)를 HTML의 canonical 태그와 HTTP 헤더 양쪽에서 같게 알려 줍니다.
+/
+  Link: <https://dallang-y2k.pages.dev/>; rel="canonical"
+
+/custom/
+  Link: <https://dallang-y2k.pages.dev/custom/>; rel="canonical"
+
+/logo/
+  Link: <https://dallang-y2k.pages.dev/logo/>; rel="canonical"

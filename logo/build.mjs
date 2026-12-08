@@ -71,6 +71,8 @@ const box = (name, bg, label, cls = '') =>
 const sizes = [['main', 240], ['main-small', 96], ['favicon', 32]];
 fs.writeFileSync(path.join(dir, 'index.html'), `<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><script>if(location.hostname==='y-enric.github.io')location.replace('https://dallang-y2k.pages.dev'+location.pathname.replace(/^\\/dallang-y2k/,'')+location.search+location.hash);</script><meta name="viewport" content="width=device-width, initial-scale=1"><title>dallang 로고 시스템</title>
+<meta name="description" content="달랑 DALLANG 로고 시스템 — 메인·서브 로고, 색상 버전과 크기 규칙을 한눈에 보는 브랜드 가이드입니다.">
+<link rel="canonical" href="https://dallang-y2k.pages.dev/logo/">
 <style>
 *{margin:0;box-sizing:border-box}body{background:${C.cream};color:${C.ink};font:14px/1.5 "Malgun Gothic",system-ui,sans-serif;padding:20px}
 h2{font-size:17px;margin:18px 0 8px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}figure{min-width:0}.w2{grid-column:span 2}
